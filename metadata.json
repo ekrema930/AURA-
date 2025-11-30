@@ -1,0 +1,5 @@
+{
+  "name": "الموديل الخفي (The Invisible Model)",
+  "description": "An AI-powered fashion tool that transforms flat lay or model photos into professional 'Invisible Mannequin' photography with customizable poses and backgrounds using Gemini 2.5.",
+  "requestFramePermissions": []
+}
